@@ -4,7 +4,7 @@ _Ensure your code is tested at least by yourself before adding it here._
 
 ## Table of Contents
 
-- [Open dotfiles](open-dotfiles)
+- [Open dotfiles](#open-dotfiles)
 
 ### Open dotfiles
 
