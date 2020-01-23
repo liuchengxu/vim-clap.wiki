@@ -5,6 +5,7 @@ _Ensure your code is tested at least by yourself before adding it here._
 ## Table of Contents
 
 - [Open dotfiles](#open-dotfiles)
+- [Execute custom commands](#execute-custom-commands)
 
 ### Open dotfiles
 
@@ -14,4 +15,16 @@ let g:clap_provider_dotfiles = {
       \ 'sink': 'e',
       \ }
 ```
+
 Use `:Clap dotfiles` to open some dotfiles quickly.
+
+### Execute custom commands
+
+```vim
+let g:clap_provider_commands = {
+      \ 'source': ['Clap debug', 'UltiSnipsEdit'],
+      \ 'sink': { selected -> execute(selected, '')},
+      \ }
+```
+
+Use `:Clap commands` to execute the custom commands.
