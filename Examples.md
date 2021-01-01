@@ -13,6 +13,7 @@ _Ensure your code is tested at least by yourself before adding it here._
 let g:clap_provider_dotfiles = {
       \ 'source': ['~/.vimrc', '~/.spacevim', '~/.bashrc', '~/.tmux.conf'],
       \ 'sink': 'e',
+      \ 'description': 'Open some dotfile',
       \ }
 ```
 
@@ -24,6 +25,7 @@ Use `:Clap dotfiles` to open some dotfiles quickly.
 let g:clap_provider_commands = {
       \ 'source': ['Clap debug', 'UltiSnipsEdit'],
       \ 'sink': { selected -> execute(selected, '')},
+      \ 'description': 'Execute some command',
       \ }
 ```
 
