@@ -6,6 +6,7 @@ _Ensure your code is tested at least by yourself before adding it here._
 
 - [Open dotfiles](#open-dotfiles)
 - [Execute custom commands](#execute-custom-commands)
+- [Simple tasks](#simple-tasks)
 
 ### Open dotfiles
 
@@ -37,6 +38,7 @@ Use `:Clap commands` to execute the custom commands.
 function! TaskSource() abort
   let source_filetype = getbufvar(g:clap.start.bufnr, '&filetype')
   " Return the command list according to the filetype.
+  " You can also use a Dict for easier config.
   if source_filetype ==# 'rust'
     return ['cargo build', 'cargo run']
   elseif source_filetype ==# 'go'
