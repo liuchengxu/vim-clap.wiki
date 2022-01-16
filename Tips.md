@@ -10,3 +10,27 @@ For example `:Clap git_files` , `:Clap grep` etc.
 
 Note: toggling selection for all filtered results is currently not supported
 yet.
+
+### Install `gtags`
+
+Do not install it via `sudo apt install global` when using Ubuntu, better to fetch and compile the latest version on your own.
+
+1. Download the source archive from https://www.gnu.org/software/global/download.html .
+2. `pip install Pygments`
+3. Install the executable.
+
+    ```bash
+    ./configure
+    make
+    sudo make install
+    ```
+
+4. Copy gtags.conf(`/usr/local/share/gtags/gtags.conf` on Ubuntu) to `~/.globalrc`.
+
+#### Troubleshooting
+
+- GTAGS can be generated, but it is empty.
+   - Ensure `ctagscom` in `~/.globalrc` is correctly set to the u-ctags path.
+
+- `ImportError: No module named pygments.lexers`
+   - Edit `/usr/local/share/gtags/script/pygments_parser.py` and modify the line to correct python program path, e.g., `!/usr/local/bin/python3`.
